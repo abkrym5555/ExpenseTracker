@@ -1,0 +1,62 @@
+# =========================================================
+#  ExpenseTracker — Git ignore
+#  يمنع رفع ملفات البناء/الكاش/الأسرار أو أي إعدادات محلية
+# =========================================================
+
+# ---------------- Android / Gradle build output ----------------
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+hs_err_pid*.log
+
+# ---------------- Flutter / Dart build output ----------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+coverage/
+*.symbols
+*.map.json
+
+# ملفات ناتجة عن Flutter داخل مجلد android
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ---------------- Binaries / packages ----------------
+# ملحوظة: لا نستثني *.jar لأن gradle/wrapper/gradle-wrapper.jar مطلوب
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ---------------- Local config & secrets ----------------
+local.properties
+key.properties
+secrets.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+
+# ---------------- IDE / editor ----------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ---------------- OS / misc ----------------
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.tmp
