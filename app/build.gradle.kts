@@ -1,5 +1,3 @@
-import java.util.Properties
-
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -22,14 +20,12 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // المفتاح بيتقرأ من local.properties (مش من الكود) — Lab 07، خطوة API Key
-        val geminiKey = run {
-            val props = Properties()
-            val file = rootProject.file("local.properties")
-            if (file.exists()) file.inputStream().use { props.load(it) }
-            props.getProperty("gemini.api.key").orEmpty()
-        }
-        buildConfigField("String", "GEMINI_API_KEY", "\"$geminiKey\"")
+        // مفتاح Gemini مدمج مباشرة في الملف — Lab 07، خطوة API Key
+        buildConfigField(
+            "String",
+            "GEMINI_API_KEY",
+            "\"api\""
+        )
     }
 
     buildTypes {

@@ -26,11 +26,8 @@
 ./gradlew :app:installDebug
 ```
 
-> يتطلب ملف `local.properties` (غير مرفوع للمستودع) يحتوي:
-> ```
-> sdk.dir=/path/to/Android/Sdk
-> gemini.api.key=YOUR_GEMINI_KEY
-> ```
+> مفتاح Gemini **مدمج جوه `app/build.gradle.kts`**، فمش محتاج تضيفه.
+> ملف `local.properties` (غير مرفوع) بيتولّد تلقائيًا من Android Studio وفيه `sdk.dir` بس.
 
 ### ٢) تطبيق Flutter
 
